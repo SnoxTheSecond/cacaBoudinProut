@@ -1,0 +1,31 @@
+# Disaster Relief VRP - Requirements
+# Core dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+openpyxl>=3.0.0
+
+# Optimization
+pyomo>=6.4.0
+gurobipy>=9.5.0  # Optional: if Gurobi license available
+ortools>=9.4.0   # Google OR-Tools as backup solver
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+folium>=0.12.0
+plotly>=5.0.0
+
+# Report generation
+jinja2>=3.0.0
+markdown>=3.3.0
+weasyprint>=52.0  # For PDF generation (optional)
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+
+# Utilities
+tqdm>=4.62.0
+scipy>=1.7.0
+networkx>=2.6.0
